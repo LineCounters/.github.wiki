@@ -1,4 +1,4 @@
-# 📚 Introducción
+## 📚 Introducción
 
 En **Line Counters**, el **aseguramiento de la calidad del software (SQA)** es una de nuestras principales prioridades. Sabemos que seguir las mejores prácticas de ingeniería no solo mejora la calidad del producto final, sino que también optimiza la eficiencia del equipo y garantiza la satisfacción del usuario. Adoptar estándares rigurosos, realizar pruebas continuas y mantener un ciclo de retroalimentación constante son elementos fundamentales para asegurar que nuestros proyectos sean sólidos, escalables y libres de errores.
 
