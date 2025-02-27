@@ -49,7 +49,7 @@ repos:
   hooks:
     - id: conventional-pre-commit
       stages: [commit-msg]
-      args: [--verbose]
+      args: [--verbose]```
 
 ### ⚙️ DevOps
 
