@@ -94,4 +94,3 @@ jobs:
       - name: Run tests
         run: |
           python -m unittest discover -s tests -p "*_tests.py"
-
