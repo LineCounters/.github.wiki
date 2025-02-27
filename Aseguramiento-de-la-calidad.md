@@ -50,6 +50,7 @@ repos:
     - id: conventional-pre-commit
       stages: [commit-msg]
       args: [--verbose]
+
 ### ⚙️ DevOps
 
 Como parte de nuestra adopción de las mejores prácticas de la industria, hemos implementado un pipeline de **Integración Continua (CI)** en cada proyecto utilizando **GitHub Actions**. Este pipeline ejecuta validaciones automáticas en cada `push` y `pull request` cuya rama destino sea `development`, `qa` o `main`. Un ejemplo del pipeline es el siguiente:
