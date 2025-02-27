@@ -10,7 +10,7 @@ El control de versiones se lleva a cabo de manera organizada para garantizar la 
 
 * **Nombrado de la versión**: La nomenclatura para nombrar las versiones de los documentos debe seguir el formato "_Ver_ + _el número de la versión_", separados por un guion bajo. _Ejemplo: LC-ManualDeUsuario_Ver2._
 
-* **Almacenamiento de la versión anterior**: Todas las versiones anteriores de los documentos se archivarán en una carpeta denominada ***Versiones Anteriores***[https://drive.google.com/drive/u/0/folders/1l1Us3E0RMB0kNyOoUh_9x-GAxMPBg39e]. Esta carpeta sirve como repositorio seguro para las versiones previas, permitiendo su recuperación si es necesario.
+* **Almacenamiento de la versión anterior**: Todas las versiones anteriores de los documentos se archivarán en una carpeta denominada (***Versiones Anteriores***)[https://drive.google.com/drive/u/0/folders/1l1Us3E0RMB0kNyOoUh_9x-GAxMPBg39e]. Esta carpeta sirve como repositorio seguro para las versiones previas, permitiendo su recuperación si es necesario.
 
 ## Nomenclatura y almacenamiento de versiones de plantillas
 
